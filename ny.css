@@ -1,0 +1,68 @@
+
+.linguas{
+    display: flex;
+    justify-content: center;
+}
+
+.titulo{
+    display: flex;
+    justify-content: center;
+    font-family: Manufacturing Consent;
+
+}
+
+.data{
+    height: 50px;
+    width: 160px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+.subtitulo{
+    display: flex;
+}
+
+.noticia{
+    height: 90px;
+    width: 350px;
+    font-weight: 400px;
+}
+
+.subtitulo{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+.imagem img {
+    display: flex;
+    justify-content: flex-end;
+    width: 40vw;
+}
+
+
+
+.geral{
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+#conteudo-principal{
+    display: flex;
+    flex-direction: row;
+}
+.texto{
+    display: flex;
+    flex-direction: column;
+}
+.conteudo-dois{
+    width: 250px;
+}
